@@ -2,17 +2,28 @@
 
 - type: github
   icon: "fab fa-github"
+  url: "https://github.com/1byteBoy"
 
-- type: twitter
-  icon: "fa-brands fa-x-twitter"
+# - type: twitter
+#   icon: "fa-brands fa-x-twitter"
 
-- type: email
-  icon: "fas fa-envelope"
-  noblank: true # open link in current tab
+# - type: email
+#   icon: "fas fa-envelope"
+#   noblank: true # open link in current tab
 
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
+# - type: htb
+#   icon: "fa-solid fa-cube"
+#   # icon: "htb"
+#   url: "https://app.hackthebox.com/users/1073198"
+
+# - type: thm
+#   icon: "fa-solid fa-cloud"
+#   # icon: "thm"
+#   url: "https://tryhackme.com/r/p/8bitBoy"
+
+# - type: rss
+#   icon: "fas fa-rss"
+#   noblank: true
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: mastodon
